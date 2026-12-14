@@ -8,13 +8,14 @@ We speed up a 27B robot reasoning model in two ways: a fused GPU kernel shortens
 each verification step, and a DFlash2 drafter tuned on PEAR rollouts gets more
 tokens accepted per step. We measure one robot session at a time.
 
-**[Demo video](tinyml_demo.mp4) · [Results and ablations](RESULTS.md) · [PEAR source](https://github.com/mit-han-lab/pear)**
+**[Results and ablations](RESULTS.md) · [PEAR source](https://github.com/mit-han-lab/pear)**
 
-[![Two arms sorting fruit, with the head and wrist camera views](data/preview.jpg)](tinyml_demo.mp4)
+![Two real-robot tasks side by side: putting fruit in a box and aligning four blocks](data/demo_preview.gif)
 
-The robot puts fruit in a box and aligns four blocks. Open [index.html](index.html)
-locally to play the silent 92-second video. The footage is shown at 2× speed for
-presentation; speedups below come from server measurements.
+**Full demo** (92 seconds, 1080p, silent) · [Compressed MP4 · 9.4 MB](https://raw.githubusercontent.com/JerryGJX/6.5940-group-project/master/tinyml_demo_web.mp4) · [Original MP4 · 28.7 MB](https://raw.githubusercontent.com/JerryGJX/6.5940-group-project/master/tinyml_demo.mp4)
+
+The full video shows the robot's camera views and model actions. Footage plays
+at 2× speed for presentation; the speedups below come from server measurements.
 
 ## Run on one GPU
 
