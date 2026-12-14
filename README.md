@@ -2,7 +2,8 @@
 
 MIT 6.5940 · TinyML and Efficient Deep Learning Computing · Fall 2026
 
-Zhilei Bei, Junxian Guo, Keya Hu, Haoyu Xiong
+Zhilei Bei, Junxian Guo, Keya Hu, Haoyu Xiong<br>
+*All authors contributed equally. Names are listed alphabetically by surname, with no implied ranking.*
 
 We speed up a 27B robot reasoning model in two ways: a fused GPU kernel shortens
 each verification step, and a DFlash2 drafter tuned on PEAR rollouts gets more
